@@ -1,0 +1,25 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="google-site-verification" content="zuxTAbHrb7zEExEnDvEgykVl248AzYTG1k_8vFzzA1c" /><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Videy Like</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script><link rel="stylesheet" href="style.css"></head>
+<body data-page="index"><header id="header"></header><main class="max-w-5xl mx-auto px-4 pb-10">
+<section class="hero">
+<span class="badge">● FRESH PICKS FOR YOU</span>
+<h1 class="text-[30px] sm:text-[34px] font-extrabold leading-[1.15] my-3">Temukan tontonan <span class="grad">seru</span> berikutnya.</h1>
+<p class="text-[13px] leading-relaxed text-[#a7c4bc] mb-5">Jelajahi koleksi video terbaru, lihat yang sedang ramai ditonton, dan temukan pilihan favoritmu.</p>
+<div class="flex flex-wrap gap-2"><a class="btn" href="#collection">Jelajahi koleksi →</a><button class="btn ghost" id="goTrending">Video trending ↗</button></div>
+</section>
+<div class="grid grid-cols-3 gap-[10px] my-4">
+<div class="stat"><small>TOTAL KOLEKSI</small><b id="sTotal">–</b> <i>video</i></div>
+<div class="stat"><small>DITAMPILKAN</small><b id="sShown">–</b> <i>hasil</i></div>
+<div class="stat"><small>HALAMAN</small><b id="sPage">1</b> <i id="sPages">/ 1</i></div></div>
+<section id="collection"><h2 class="text-[22px] font-bold">Video Collection</h2>
+<p class="muted text-xs mb-3">Pilih berdasarkan urutan atau cari judul video.</p>
+<form id="search" class="flex gap-2 mb-3"><input id="q" class="field" placeholder="Cari video..." aria-label="Cari video"><button class="btn !rounded-[14px]">Cari ↗</button></form>
+<div class="tabs"><button data-sort="new" class="on">✦ New</button><button data-sort="trending">↗ Trending</button><button data-sort="oldest">🕒 Oldest</button></div>
+<p class="muted text-xs my-3" id="info">Menampilkan koleksi video</p>
+<div id="grid" class="grid grid-cols-3 md:grid-cols-4 gap-2 md:gap-4"></div>
+<nav id="pager" class="flex justify-center gap-2 mt-6"></nav></section>
+<button class="fab" id="fab" aria-label="Upload video">＋</button>
+<dialog id="upDialog"><form method="dialog" class="text-right"><button class="btn ghost">Tutup ✕</button></form><iframe title="Upload video"></iframe></dialog>
+</main><footer id="footer"></footer><script type="module" src="app.js"></script></body></html>

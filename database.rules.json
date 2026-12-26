@@ -1,0 +1,12 @@
+{"rules":{
+ "videos":{".read":true,"$id":{".write":"!data.exists() && newData.exists()",".validate":"newData.hasChildren(['title','url','createdAt'])",
+  "title":{".validate":"newData.isString() && newData.val().length <= 120"},
+  "url":{".validate":"newData.isString() && newData.val().beginsWith('https://')"},
+  "views":{".write":"data.exists() && newData.exists()",".validate":"newData.val() === 0 || newData.val() === data.val() + 1"},
+  "likes":{".write":"data.exists() && newData.exists()",".validate":"newData.val() === 0 || newData.val() === data.val() + 1"}}},
+ "comments":{".read":true,"$v":{"$c":{".write":"!data.exists() && newData.exists()",".validate":"newData.hasChildren(['name','text','createdAt'])",
+  "name":{".validate":"newData.isString() && newData.val().length <= 40"},
+  "text":{".validate":"newData.isString() && newData.val().length <= 1000"},
+  "likes":{".write":"data.exists() && newData.exists()",".validate":"newData.val() === 0 || newData.val() === data.val() + 1"}}}},
+ "reports":{"$r":{".write":"!data.exists() && newData.exists()"}}
+}}
