@@ -1,0 +1,16 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="google-site-verification" content="zuxTAbHrb7zEExEnDvEgykVl248AzYTG1k_8vFzzA1c" /><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Upload | Videy Like</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script><link rel="stylesheet" href="style.css"></head>
+<body data-page="upload"><header id="header"></header><main class="max-w-5xl mx-auto px-4 pb-10">
+<form id="up" class="card !rounded-3xl p-5 grid gap-3 max-w-lg mx-auto"><h1 class="text-[22px] font-bold">Upload video</h1>
+<input id="t" class="field" placeholder="Judul video" maxlength="120" required>
+<textarea id="d" class="field h-20" placeholder="Deskripsi" maxlength="2000"></textarea>
+<input id="u" class="field" placeholder="Nama uploader" maxlength="40" required>
+<label id="drop" class="drop"><span id="fname">Pilih atau seret file MP4/WebM (maks. 50 MB)</span><input id="file" type="file" accept="video/mp4,video/webm" hidden></label>
+<input id="url" type="url" class="field" placeholder="Atau URL video https:// (opsional)">
+<input id="dur" class="field" placeholder="Durasi (otomatis)" readonly>
+<label class="text-xs flex gap-2"><input type="checkbox" required> Saya berhak mengunggah video ini, dan semua orang di dalamnya berusia 18+ serta setuju dipublikasikan.</label>
+<progress id="bar" max="100" value="0" class="w-full" hidden></progress><p id="msg" class="text-xs text-[#86efac]" role="status"></p>
+<button class="btn" id="send">Upload Sekarang</button></form>
+</main><footer id="footer"></footer><script type="module" src="app.js"></script></body></html>
